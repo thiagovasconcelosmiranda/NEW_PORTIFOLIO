@@ -432,6 +432,12 @@ main .banner .banner-info {
   align-items: center;
   flex-direction: column;
 }
+main .banner .banner-info .banner-buttons {
+  width: 70%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 main .banner .banner-info p,
 main .banner .banner-info h1 {
   text-align: center;
@@ -439,12 +445,24 @@ main .banner .banner-info h1 {
   margin-bottom: 20px;
 }
 main .banner .banner-info p {
-  font-size: 35px;
+  font-size: 25px;
   margin-bottom: 20px;
+  color: rgb(195, 193, 193);
+}
+main .banner .banner-info .banner-title {
+  font-size: 28px;
+  color: #fff;
+  background-color: rgb(192, 14, 14);
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
 }
 main .banner .banner-info h1 {
-  font-size: 80px;
+  font-size: 70px;
   font-family: "Sora", sans-serif;
+}
+main .banner .banner-info h1 span {
+  color: rgb(192, 14, 14);
 }
 main .banner .banner-info .down {
   position: absolute;
@@ -657,6 +675,9 @@ main .pag-item .contact .contact-item address .social-group .social .social-link
 @media (max-width: 700px) {
   body .banner .banner-info h1 {
     font-size: 35px;
+  }
+  body .banner .banner-info .banner-buttons {
+    flex-direction: column;
   }
   body .pag-item {
     height: auto;
@@ -1367,17 +1388,26 @@ footer p {
   height: 60px;
   position: fixed;
   right: 20px;
-  bottom: 30px;
+  bottom: -200%;
   border-radius: 50%;
   background-color: rgb(11, 163, 79);
   display: flex;
   justify-content: center;
   align-items: center;
-  z-index: 99;
+  z-index: 80;
+  transition: 1s ease-in-out;
 }
 .whatsapp a i {
   font-size: 35px;
   color: #fff;
+}
+
+.active-whatsapp {
+  bottom: 30px;
+}
+
+.disabled-whatsapp {
+  bottom: -200%;
 }
 
 .container-load {

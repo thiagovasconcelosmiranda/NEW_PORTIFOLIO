@@ -10,6 +10,18 @@
             }
         });
 
-       
+        const whatsapp = document.querySelector('.whatsapp');
+
+        document.addEventListener('scroll', () => {
+            if (window.scrollY > 691.1111450195312) {
+                whatsapp.classList.add('active-whatsapp');
+                whatsapp.classList.remove('disabled-whatsapp');
+
+            } else if (window.scrollY < 691.1111450195312) {
+                whatsapp.classList.add('disabled-whatsapp');
+                whatsapp.classList.remove('active-whatsapp');
+            }
+        });
+
     });
 }());
