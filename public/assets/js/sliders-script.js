@@ -203,7 +203,7 @@
 
                 const p = document.createElement('p');
                 p.innerHTML = item.description;
-                if (p.innerHTML.length >= 450) {
+                if (p.innerHTML.length >= 300) {
                     projectDescription.style.overflowY = 'scroll';
                     projectDescription.style.height = '300px';
                 }
