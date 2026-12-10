@@ -17,24 +17,31 @@ let projects = [
     },
     {
         id: 1,
-        description: "Projeto desenvolvido para venda e divugação de receptores de satélites e IPTV. No site você encontra driver para atualização de equipamentos e vendas de pacotes.",
+        description: `O JAVIS é um assistente virtual desenvolvido em C# com o objetivo de proporcionar uma experiência de interação por voz com o computador, utilizando inteligência artificial para interpretar comandos, responder perguntas e executar tarefas automaticamente.
+
+O projeto combina reconhecimento de voz, processamento de linguagem natural e síntese de voz, criando uma experiência interativa com um avatar robótico animado.`,
         linguas: ['fa-brands/fa-html5', 'fa-brands/fa-css3-alt', 'fa-brands/fa-sass', 'fa-brands/fa-node', 'fa-brands/fa-git', 'fa-solid/fa-database'],
         video: '',
-        image: '/assets/images/projects/owflow.png',
-        link: 'https://onflow-go-cod.vercel.app/',
+        image: '/assets/images/projects/assistente.png',
+        link: '',
         style: '',
         title: 'Mais Detalhe',
         category: 'site',
         classBackground: 'background-rose',
-        github: 'https://github.com/thiagovasconcelosmiranda/OnflowGo-Cod'
+        github: 'https://github.com/thiagovasconcelosmiranda/'
 
     },
     {
         id: 2,
-        description: "Projeto desenvolvido para ajudar pessoas (PCD) a se comunicar. site web moderno.",
+        description: `Desenvolvi um aplicativo de controle remoto para Android TV, permitindo que o usuário transforme seu smartphone em um controle inteligente, com comunicação através da rede Wi-Fi local. Descoberta automática de dispositivos Android TV conectados à mesma rede Wi-Fi.
+        Conexão e comunicação entre smartphone e televisão.
+        Controle de navegação, volume, reprodução e pausa.
+        Acesso rápido aos aplicativos instalados na TV.
+        Interface moderna, intuitiva e responsiva.
+        Integração entre aplicativo mobile e serviços de comunicação.`,
         linguas: ['fa-brands/fa-html5', 'fa-brands/fa-css3-alt', 'fa-brands/fa-php', 'fa-brands/fa-git', 'fa-solid/fa-database'],
         video: '',
-        image: '/assets/images/projects/icon.png',
+        image: '/assets/images/projects/controle.png',
         link: 'https://icom-bqcn.vercel.app/',
         style: '',
         title: 'Mais Detalhe',
