@@ -41,12 +41,12 @@ let projects = [
         linguas: ['fa-brands/fa-html5', 'fa-brands/fa-css3-alt', 'fa-brands/fa-git',],
         video: '',
         image: '/assets/images/projects/controle.png',
-        link: 'https://icom-bqcn.vercel.app/',
+        link: '',
         style: '',
         title: 'Mais Detalhe',
         category: 'site',
         classBackground: 'background-blue',
-        github: 'https://github.com/thiagovasconcelosmiranda/Icon-libras'
+        github: 'https://github.com/thiagovasconcelosmiranda/'
     },
     {
         id: 3,
