@@ -1,10 +1,10 @@
 
 let projects = [
-   
-   
+
+
     {
         id: 0,
-        description:"Projeto para divugação de óculos de graus e sol. O sate conta com um designer moderno e leve para o usuúrio navegar.",
+        description: "Projeto para divugação de óculos de graus e sol. O sate conta com um designer moderno e leve para o usuúrio navegar.",
         linguas: ['fa-brands/fa-html5', 'fa-brands/fa-css3-alt', 'fa-brands/fa-sass', 'fa-brands/fa-node', 'fa-brands/fa-git', 'fa-solid/fa-database'],
         video: '',
         image: '/assets/images/projects/otica.png',
@@ -18,9 +18,8 @@ let projects = [
     {
         id: 1,
         description: `O JAVIS é um assistente virtual desenvolvido em C# com o objetivo de proporcionar uma experiência de interação por voz com o computador, utilizando inteligência artificial para interpretar comandos, responder perguntas e executar tarefas automaticamente.
-
-O projeto combina reconhecimento de voz, processamento de linguagem natural e síntese de voz, criando uma experiência interativa com um avatar robótico animado.`,
-        linguas: ['fa-brands/fa-html5', 'fa-brands/fa-css3-alt', 'fa-brands/fa-git', ],
+        O projeto combina reconhecimento de voz, processamento de linguagem natural e síntese de voz, criando uma experiência interativa com um avatar robótico animado.`,
+        linguas: ['fa-brands/fa-html5', 'fa-brands/fa-css3-alt', 'fa-brands/fa-git',],
         video: '',
         image: '/assets/images/projects/assistente.png',
         link: '',
@@ -39,7 +38,7 @@ O projeto combina reconhecimento de voz, processamento de linguagem natural e s�
         Acesso rápido aos aplicativos instalados na TV.
         Interface moderna, intuitiva e responsiva.
         Integração entre aplicativo mobile e serviços de comunicação.`,
-        linguas: ['fa-brands/fa-html5', 'fa-brands/fa-css3-alt',  'fa-brands/fa-git',],
+        linguas: ['fa-brands/fa-html5', 'fa-brands/fa-css3-alt', 'fa-brands/fa-git',],
         video: '',
         image: '/assets/images/projects/controle.png',
         link: 'https://icom-bqcn.vercel.app/',
@@ -62,6 +61,6 @@ O projeto combina reconhecimento de voz, processamento de linguagem natural e s�
         classBackground: 'background-blue',
         github: ''
     },
-   
+
 ];
 
