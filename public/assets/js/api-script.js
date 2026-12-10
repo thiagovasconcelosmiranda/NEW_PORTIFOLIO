@@ -8,7 +8,6 @@
                 method: 'GET',
                 headers: {
                     'Content-Type': 'application/json',
-                     'Authorization': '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'
                 }
             });
             const json = await res.json();
