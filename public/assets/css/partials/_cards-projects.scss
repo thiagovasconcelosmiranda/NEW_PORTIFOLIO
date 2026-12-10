@@ -53,10 +53,13 @@
 
     .project-image {
         position: relative;
-        overflow: hidden;       
+        overflow: hidden;  
+        display: flex;  
+        justify-content: center;
+        align-items: center;   
 
         img {
-            width: 100%;
+            width: inherit;
             height: 100%;
             object-fit: cover;
             transition: 0.8s;

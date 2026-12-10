@@ -790,9 +790,12 @@ main .pag-item .contact .contact-item address .social-group .social .social-link
 .projects .project-image {
   position: relative;
   overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 .projects .project-image img {
-  width: 105%;
+  width: inherit;
   height: 100%;
   -o-object-fit: cover;
      object-fit: cover;
