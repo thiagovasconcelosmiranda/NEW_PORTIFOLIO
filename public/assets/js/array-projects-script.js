@@ -50,7 +50,24 @@ let projects = [
     },
     {
         id: 3,
-        description: "Loja virtual e-commerce com foco em Vendas de consoles e jogos.",
+        description: `Desenvolvimento de uma plataforma de comércio eletrônico completa, utilizando Laravel 10 integrado a uma API desenvolvida em Node.js.
+        O sistema foi projetado para oferecer uma experiência de compra moderna, intuitiva e segura, permitindo que os usuários naveguem pelo catálogo de produtos, realizem pesquisas avançadas e gerenciem suas compras.
+        Cadastro e autenticação de usuários.
+        Catálogo e gerenciamento de produtos.
+        Carrinho de compras.
+        Lista de produtos favoritos.
+        Sistema de buscas avançadas.
+        Integração entre Laravel e API Node.js.
+        Gerenciamento de informações dos usuários.
+        Organização e processamento das operações da loja.
+        Tecnologias utilizadas:
+        Laravel 10 – desenvolvimento do sistema backend.
+        PHP – lógica de negócio.
+        Node.js – desenvolvimento e integração da API.
+        JavaScript – funcionalidades e interatividade.
+        Banco de dados – armazenamento e gerenciamento das informações.
+        Objetivo: desenvolver uma solução completa de comércio eletrônico, aplicando conceitos de arquitetura backend, integração de APIs, autenticação, gerenciamento de dados e experiência do usuário.
+       `,
         linguas: ['fa-brands/fa-html5', 'fa-brands/fa-css3-alt', 'fa-brands/fa-php', 'fa-brands/fa-git', 'fa-solid/fa-database'],
         video: 'dc_games.mp4',
         image: '/assets/images/projects/dc-games.png',

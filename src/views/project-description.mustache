@@ -1,0 +1,20 @@
+{{>partials/header}}
+<div class="project-description">
+     <div class="project-description-title">
+        <h1>Controle remoto smart</h1>
+     </div>
+
+       {{#list}}
+        <div class="project-description-content">
+            <div class="project-description-content-image">
+                <img src="/assets/images/projects/{{img}}" alt="Controle Remoto Smart">
+            </div>
+            <div class="project-description-content-text">
+                <p>{{description}}</p>
+            </div>
+            
+        </div>
+        {{/list}}
+</div>
+{{>partials/reload}}
+{{>partials/footer}}
