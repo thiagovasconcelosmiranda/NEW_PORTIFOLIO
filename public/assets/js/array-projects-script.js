@@ -70,7 +70,7 @@ let projects = [
         image: '/assets/images/projects/controle.png',
         link: '',
         style: '',
-        title: 'Mais Detalhe',
+        title: 'Controle TCL',
         category: 'site',
         classBackground: 'background-blue',
         github: 'https://github.com/thiagovasconcelosmiranda/',
