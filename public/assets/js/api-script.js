@@ -29,7 +29,7 @@
 
             })
             .catch(error => {
-                console.error('Erro ao buscar dados do GitHub:', error);
+                //console.error('Erro ao buscar dados do GitHub:', error);
                 //alert('Erro ao buscar dados do GitHub! Verifique o log do console para mais detalhes.');
             });
 

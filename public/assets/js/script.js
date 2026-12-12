@@ -1,5 +1,7 @@
 (function () {
     window.addEventListener('load', () => {
+        if(!document.querySelector('#check-option')) return;
+        
         document.querySelector('#check-option').addEventListener('click', () => {
             const ulOptions = document.querySelector('nav ul');
 
