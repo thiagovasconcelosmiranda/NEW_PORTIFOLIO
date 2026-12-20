@@ -16,10 +16,8 @@
             return document.querySelectorAll(query);
         }
 
+        const body = querySelector('body');
         const projectHTML = querySelector('.projects');
-
-
-
 
 
         function getProject(category = null) {
@@ -99,6 +97,10 @@
 
         function itemModal(project) {
             project.addEventListener('click', (e) => {
+
+               
+                body.style.overflow = 'hidden';
+
                 const elementId = querySelector('.hover-info', project).id;
                 projects.forEach(item => {
 
@@ -206,7 +208,6 @@
 
                 const p = document.createElement('p');
                 p.innerHTML = item.description;
-                //alert(p.innerHTML.length);
                 if (p.innerHTML.length > 400) {
                     p.style.overflowY = 'scroll';
                     p.style.height = '100px';
@@ -243,7 +244,6 @@
                 if (item.descriptionProject.length > 0) {
                     const a4 = document.createElement('a');
                     a4.href = `/projeto/${item.id}`;
-                    //a4.setAttribute('target', '__blank');
                     buttonLink.appendChild(a4);
                     a4.innerHTML = 'Mais detalhes';
                 }
@@ -261,6 +261,7 @@
             closeModal.addEventListener('click', () => {
                 id = 0;
                 modal.style.display = "none";
+                body.style.overflow = 'scroll'
             });
 
             function sliderBody(id) {
