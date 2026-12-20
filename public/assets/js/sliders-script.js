@@ -207,10 +207,9 @@
                 const p = document.createElement('p');
                 p.innerHTML = item.description;
                 //alert(p.innerHTML.length);
-                if (p.innerHTML.length > 600) {
-                   // projectDescription.style.overflowY = 'scroll';
+                if (p.innerHTML.length > 400) {
                     p.style.overflowY = 'scroll';
-                    p.style.height = '200px';
+                    p.style.height = '100px';
                 }
 
                 const buttonLink = document.createElement('div');
