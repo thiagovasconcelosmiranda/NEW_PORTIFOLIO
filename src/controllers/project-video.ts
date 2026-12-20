@@ -5,7 +5,7 @@ export const getVideoProject = (req: Request, res: Response) => {
    const viewHeader:boolean = false;
    const viewFooter:boolean = false;
 
-   res.render('video-project', {
+   res.render('project-video', {
     video, viewHeader, viewFooter
    });
 }

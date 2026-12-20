@@ -18,10 +18,10 @@
 
         const projectHTML = querySelector('.projects');
 
-      
-        
-        
-        
+
+
+
+
         function getProject(category = null) {
             projectHTML.innerHTML = '';
 
@@ -98,13 +98,12 @@
 
 
         function itemModal(project) {
-            //select project
             project.addEventListener('click', (e) => {
                 const elementId = querySelector('.hover-info', project).id;
                 projects.forEach(item => {
 
                     if (elementId == item.id)
-                       createElementSlider(projects, elementId);
+                        createElementSlider(projects, elementId);
                 });
             });
         }
@@ -207,9 +206,11 @@
 
                 const p = document.createElement('p');
                 p.innerHTML = item.description;
-                if (p.innerHTML.length >= 300) {
-                    projectDescription.style.overflowY = 'scroll';
-                    projectDescription.style.height = '300px';
+                //alert(p.innerHTML.length);
+                if (p.innerHTML.length > 600) {
+                   // projectDescription.style.overflowY = 'scroll';
+                    p.style.overflowY = 'scroll';
+                    p.style.height = '200px';
                 }
 
                 const buttonLink = document.createElement('div');
@@ -239,9 +240,9 @@
                     a3.innerHTML = 'Assistir video';
                 }
 
-                
-                if(item.descriptionProject.length > 0){
-                  const a4 = document.createElement('a');
+
+                if (item.descriptionProject.length > 0) {
+                    const a4 = document.createElement('a');
                     a4.href = `/projeto/${item.id}`;
                     //a4.setAttribute('target', '__blank');
                     buttonLink.appendChild(a4);
@@ -296,40 +297,45 @@
         }
         getProjectDescription();
 
-        function getProjectDescription(){
-            if(!querySelector('.project-description')) return;
+        function getProjectDescription() {
+
+            if (!querySelector('.project-description')) return;
 
             const projectDescription = querySelector('.project-description');
             const id = projectDescription.getAttribute('data-id');
             const data = projects.find(projeto => projeto.id === parseInt(id));
-        
-         const title = querySelector('.project-description-title h1', projectDescription);
-          
-          const projectHTML = querySelector('.list-project-description');
 
-          projectHTML.innerHTML = ``;
-        
-          data.descriptionProject.map(item => {
-           projectHTML.innerHTML += 
-           `
+            const title = querySelector('.project-description-title-top h1', projectDescription);
+
+            const projectHTML = querySelector('.list-project-description');
+
+            projectHTML.innerHTML = ``;
+
+            data.descriptionProject.map(item => {
+                projectHTML.innerHTML +=
+                    `
             <div class="project-description-content">
             <div class="project-description-content-image">
                 <img src="/assets/images/projects/${item.img}" alt="Controle Remoto Smart">
             </div>
             <div class="project-description-content-text">
+            <div class="project-description-content-title">
+                  <h5>${item.title}</h5>
+                </div>
                 <p>${item.description}</p>
             </div>
             
          </div>
             `
-          });
-          
-          title.innerHTML= data.title;
+            });
 
-         querySelector('.close',projectDescription).addEventListener('click', () => {
-            window.location.href = '/';
-         });
+            title.innerHTML = data.title;
         }
 
+        querySelectorAll('.close').forEach(item => {
+            item.addEventListener('click', () => {
+                window.location.href = '/';
+            });
+        });
     });
 }());

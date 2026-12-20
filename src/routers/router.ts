@@ -1,6 +1,6 @@
 import { Router } from "express";
 import * as homeController  from '../controllers/home';
-import * as videoProjectController from '../controllers/video-project';
+import * as videoProjectController from '../controllers/project-video';
 import * as ProjectDescriptionController from '../controllers/project-description';
 
 export const router = Router();

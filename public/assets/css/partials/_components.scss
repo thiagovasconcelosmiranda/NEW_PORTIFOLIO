@@ -89,6 +89,8 @@ strong{
         }
     }
 
+
+
     a:hover {
         background-color: $red;
         color: $white;
@@ -123,6 +125,23 @@ strong{
 .background-blue {
     background-color: rgb(15, 15, 56);
 }
+
+
+    .close {
+        width: 100%;
+        display: flex;
+        padding: 10px 20px;
+        justify-content: end;
+        align-items: end;
+
+        i {
+            color: $white;
+            font-size: 3rem;
+            cursor: pointer;
+        
+        }
+    }
+
 
 
 @media(min-width: $width1) and (max-width: $width2) {

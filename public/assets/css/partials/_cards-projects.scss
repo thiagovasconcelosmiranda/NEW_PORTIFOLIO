@@ -8,7 +8,6 @@
     gap: 30px;
 
     .button {
-       
         color: $gray;
         font-size: 20px;
         cursor: pointer;
@@ -29,7 +28,6 @@
         font-weight: bold;
     }
 }
-
 
 .projects {
     width: 100%;
@@ -53,15 +51,14 @@
 
     .project-image {
         position: relative;
-        overflow: hidden;  
-        display: flex;  
+        overflow: hidden;
+        display: flex;
         justify-content: center;
-        align-items: center;   
+        align-items: center;
 
         img {
-            width: inherit;
-            height: 100%;
-            object-fit: cover;
+            width: 80%;
+            object-fit: contain;
             transition: 0.8s;
             cursor: pointer;
         }
@@ -80,7 +77,7 @@
             background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7));
             cursor: pointer;
 
-            h3{
+            h3 {
                 text-align: center;
                 color: #fff;
                 font-weight: 300;
@@ -99,14 +96,23 @@
     }
 }
 
-@media (min-width: $width1) and (max-width: $width2) {
-     .projects {
+@media (min-width: $width3) and (max-width: $width2) {
+    .projects {
         width: 80%;
         height: auto;
         margin: auto;
         background-color: #000;
         display: flex;
         flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        .project-image {
+            width: inherit;
+            height: 400px;
+            img {
+                width: inherit;
+            }
+        }
     }
     .buttons {
         width: 100%;
@@ -117,7 +123,6 @@
         justify-content: center;
 
         .button {
-            
             color: $gray;
             font-size: 20px;
             cursor: pointer;
@@ -174,10 +179,14 @@
         width: 80%;
         height: auto;
         margin: auto;
-        background-color: #000;
+        background-color: $black;
         display: flex;
         flex-wrap: wrap;
 
-
+        .project-image {
+            img {
+                max-width: 400px;
+            }
+        }
     }
 }
