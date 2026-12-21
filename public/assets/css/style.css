@@ -390,6 +390,8 @@ header .nav-item #check-option:checked + label span:nth-child(3) {
     justify-content: start;
     border-top: 1px solid gray;
     padding-left: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
   }
   header .nav-item nav .social-links {
     gap: 10px;
