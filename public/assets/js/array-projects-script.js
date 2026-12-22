@@ -113,7 +113,7 @@ let projects = [
 
         descriptionProject: [
             {
-                id: 1,
+                id: 5,
                 title: `Assitente virtual com recoehcimento de voz`,
                 img: 'assistente_2.jfif',
                 description: `Reconhecimento de voz
@@ -121,7 +121,7 @@ let projects = [
                 porjectId: 1
             },
             {
-                id: 2,
+                id: 6,
                 title: `Visual do assistente`,
                 img: 'assistente_3.jfif',
                 description: `Avatar do JAVIS
@@ -130,7 +130,7 @@ let projects = [
             },
 
             {
-                id: 2,
+                id: 7,
                 title: `Assitente virtual integrado com IA`,
                 img: 'assistente_4.jfif',
                 description: `Avatar do JAVIS
@@ -160,7 +160,7 @@ let projects = [
         github: 'https://github.com/thiagovasconcelosmiranda/',
         descriptionProject: [
             {
-                id: 1,
+                id: 8,
                 title: `Controle remoto para smart`,
                 img: 'controle.png',
                 description: `
@@ -205,32 +205,32 @@ let projects = [
         github: '',
         descriptionProject: [
             {
-                id: 1,
+                id: 9,
                 title: 'Login de acesso',
-                img: '/login_dc_games.png',
+                img: 'login_dc_games.png',
                 description: `Sistema de login com designer moderno! Sistema seguro com criptografia.`,
                 porjectId: 2
             },
             {
-                id: 2,
+                id: 10,
                 title: 'Carrinho de compras',
-                img: '/carrinho_dc_games.png',
+                img: 'carrinho_dc_games.png',
                 description: `Página de carrinho! O usuário poderá adicionar seus produtos
                e a quantidade do mesmo para realizar sua compra.`,
                 porjectId: 2
             },
             {
-                id: 3,
+                id: 11,
                 title: 'Página de busca de produtos',
-                img: '/search_dc_games.png',
+                img: 'search_dc_games.png',
                 description: `Busca avançada! Facilitando na procura de seu produto favoritos.`,
                 porjectId: 2
             },
 
             {
-                id: 4,
+                id: 12,
                 title: 'Meus Favoritos',
-                img: '/favorites_dc_games.png',
+                img: 'favorites_dc_games.png',
                 description: `Achou seu produto preferido? Registre nos favoritos.`,
                 porjectId: 2
             },

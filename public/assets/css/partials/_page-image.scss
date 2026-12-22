@@ -1,0 +1,35 @@
+.page-image{
+    width: 80%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: auto;
+    background-color: $blue2;
+
+    .page-image-img {
+        width: 60%;
+        height: 60%;
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        img{
+         width: 100%;
+         object-fit: cover;
+        }
+    }
+}
+
+@media (max-width: 800px) {
+.page-image{
+    width: 100%;
+    height: 90%;
+
+    .page-image-img {
+        width: 80%;
+    }
+}
+}

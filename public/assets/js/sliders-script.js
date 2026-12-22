@@ -98,7 +98,7 @@
         function itemModal(project) {
             project.addEventListener('click', (e) => {
 
-               
+
                 body.style.overflow = 'hidden';
 
                 const elementId = querySelector('.hover-info', project).id;
@@ -166,18 +166,24 @@
                 sliderGroup.classList.add('row');
                 sliders.appendChild(sliderGroup);
 
+                const a8 = document.createElement('a');
+                a8.setAttribute('href', `/projeto/image/${item.image.split('/')[4]}`);
+
                 const image = document.createElement('div');
                 image.classList.add('image');
+                a8.appendChild(image);
 
                 const img = document.createElement('img');
                 img.src = item.image
                 image.appendChild(img);
+                image.style.cursor = "pointer";
 
-                sliderGroup.append(image);
+                sliderGroup.append(a8);
+
 
                 const infoProject = document.createElement('div');
                 infoProject.classList.add('info-project');
-                image.after(infoProject);
+                a8.after(infoProject);
 
                 const projectTitle = document.createElement('div');
                 projectTitle.classList.add('project-title');
@@ -312,11 +318,15 @@
             projectHTML.innerHTML = ``;
 
             data.descriptionProject.map(item => {
+                console.log(item.img)
                 projectHTML.innerHTML +=
                     `
             <div class="project-description-content">
             <div class="project-description-content-image">
-                <img src="/assets/images/projects/${item.img}" alt="Controle Remoto Smart">
+              <a href="/projeto/image/${item.img}">
+                <img src="/assets/images/projects/${item.img}"
+                 alt="Controle Remoto Smart">
+              </a>
             </div>
             <div class="project-description-content-text">
             <div class="project-description-content-title">

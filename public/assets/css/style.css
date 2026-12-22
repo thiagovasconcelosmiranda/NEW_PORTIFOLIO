@@ -1152,14 +1152,20 @@ main .pag-item .contact .contact-item address .social-group .social .social-link
   background-color: rgb(7, 7, 35);
   padding: 10px;
 }
-.project-body .display-slider .sliders .slider-group .image {
-  width: 60%;
+.project-body .display-slider .sliders .slider-group a {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.project-body .display-slider .sliders .slider-group a .image {
+  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 10px;
 }
-.project-body .display-slider .sliders .slider-group .image img {
+.project-body .display-slider .sliders .slider-group a .image img {
   width: 100%;
   -o-object-fit: contain;
      object-fit: contain;
@@ -1358,12 +1364,12 @@ main .pag-item .contact .contact-item address .social-group .social .social-link
   .project-body .display-slider .sliders .slider-group {
     width: 100vw;
   }
-  .project-body .display-slider .sliders .slider-group .image {
+  .project-body .display-slider .sliders .slider-group a {
     width: 100%;
-    height: 400px;
+    height: auto;
     display: flex;
   }
-  .project-body .display-slider .sliders .slider-group .image img {
+  .project-body .display-slider .sliders .slider-group a .image img {
     width: 100%;
     -o-object-fit: contain;
        object-fit: contain;
@@ -1578,6 +1584,7 @@ footer p {
 }
 .project-description .project-description-content .project-description-content-image {
   width: 46%;
+  cursor: pointer;
 }
 .project-description .project-description-content .project-description-content-image img {
   width: 100%;
@@ -1613,11 +1620,43 @@ footer p {
   flex-direction: column;
 }
 
+.page-image {
+  width: 80%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin: auto;
+  background-color: rgb(7, 7, 35);
+}
+.page-image .page-image-img {
+  width: 60%;
+  height: 60%;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.page-image .page-image-img img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+@media (max-width: 800px) {
+  .page-image {
+    width: 100%;
+    height: 90%;
+  }
+  .page-image .page-image-img {
+    width: 80%;
+  }
+}
 ::-moz-selection {
   background-color: rgb(192, 14, 14);
   color: #fff;
 }
-
 ::selection {
   background-color: rgb(192, 14, 14);
   color: #fff;
