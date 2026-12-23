@@ -11,11 +11,12 @@
 
 
         const banner = querySelector(' .banner .banner-image');
-        banner.style.background = `linear-gradient(rgba(0, 0, 0, 0.7),
-                    rgba(0, 0, 0, 0.7)), url('assets/images/${selectImage()}')`;
+        banner.style.background = `linear-gradient(rgba(0, 0, 0, 0.8),
+                    rgba(0, 0, 0, 0.8)), url('assets/images/${selectImage()}')`;
         banner.style.backgroundSize = 'cover';
         banner.style.backgroundRepeat = 'none';
         banner.style.backgroundPosition = 'bottom';
+        banner.style.zIndex = '-1'
 
         function selectImage() {
             const date = new Date();
@@ -28,7 +29,5 @@
             }
 
         }
-
-
     });
 }());

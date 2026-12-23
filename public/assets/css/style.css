@@ -188,7 +188,7 @@ header .nav-item {
   display: flex;
   flex-direction: column;
   left: 0;
-  z-index: 23 !important;
+  z-index: 50 !important;
 }
 header .nav-item .image-user {
   width: 53%;
@@ -427,10 +427,12 @@ main .banner .banner-image {
   position: fixed;
   top: 0;
   margin: auto;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("../images/banner1.jpg");
   background-repeat: none;
   display: flex;
   justify-content: center;
   align-items: center;
+  z-index: -1;
 }
 main .banner .banner-info {
   width: 60%;
@@ -442,9 +444,11 @@ main .banner .banner-info {
   right: 0;
   bottom: 0;
   margin: auto;
-  justify-content: center;
+  justify-content: start;
   align-items: center;
   flex-direction: column;
+  z-index: 20;
+  padding-top: 10%;
 }
 main .banner .banner-info .banner-buttons-group {
   width: 100%;
@@ -456,7 +460,6 @@ main .banner .banner-info .banner-buttons-group {
 }
 main .banner .banner-info p,
 main .banner .banner-info h1 {
-  text-align: center;
   color: #fff;
   margin-bottom: 20px;
 }
@@ -510,7 +513,6 @@ main .pag-item {
 main .pag-item .marca-dagua {
   width: 100%;
   position: absolute;
-  z-index: 20;
 }
 main .pag-item .marca-dagua .transparent {
   width: 100%;
@@ -548,6 +550,7 @@ main .pag-item .contact,
 main .pag-item .works {
   margin-top: 5%;
   padding: 20px 0;
+  z-index: 5;
 }
 main .pag-item .info-user {
   height: 100%;
@@ -653,44 +656,50 @@ main .pag-item .contact .contact-item h1 {
   font-size: 25px;
   text-transform: uppercase;
 }
-main .pag-item .contact .contact-item address {
+main .pag-item .contact .contact-item .address {
   width: auto;
   display: flex;
   flex-direction: column;
   gap: 30px;
 }
-main .pag-item .contact .contact-item address .contact-group {
+main .pag-item .contact .contact-item .address .contact-group {
   display: flex;
   align-items: center;
   gap: 10px;
 }
-main .pag-item .contact .contact-item address .contact-group h3 {
+main .pag-item .contact .contact-item .address .contact-group h3 {
   font-weight: 400;
   color: #fff;
   font-family: Arial, Helvetica, sans-serif;
 }
-main .pag-item .contact .contact-item address .contact-group i {
+main .pag-item .contact .contact-item .address .contact-group i {
   font-size: 25px;
   color: rgb(192, 14, 14);
 }
-main .pag-item .contact .contact-item address .social-group h1 {
+main .pag-item .contact .contact-item .address .social-group h1 {
   padding: 10px 0;
 }
-main .pag-item .contact .contact-item address .social-group .social {
+main .pag-item .contact .contact-item .address .social-group .social {
   width: 100%;
   height: auto;
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
 }
-main .pag-item .contact .contact-item address .social-group .social .social-link a i {
+main .pag-item .contact .contact-item .address .social-group .social .social-link a i {
   color: rgb(207, 206, 206);
   font-size: 25px;
 }
 
 @media (max-width: 800px) {
+  body .banner .banner-info .banner-title {
+    margin-top: 10px;
+  }
   body .banner .banner-info h1 {
-    font-size: 35px;
+    font-size: 25px;
+  }
+  body .banner .banner-info p {
+    font-size: 18px;
   }
   body .banner .banner-info .banner-buttons {
     flex-direction: column;
@@ -1425,14 +1434,14 @@ main .pag-item .contact .contact-item address .social-group .social .social-link
     align-items: center;
   }
 }
-footer {
+.footer-info {
   height: 200px;
   background-color: #111;
   display: flex;
   justify-content: center;
   align-items: center;
 }
-footer p {
+.footer-info p {
   color: rgb(151, 151, 151);
 }
 
