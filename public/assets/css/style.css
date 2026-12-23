@@ -448,7 +448,7 @@ main .banner .banner-info {
   align-items: center;
   flex-direction: column;
   z-index: 20;
-  padding-top: 10%;
+  padding-top: 5%;
 }
 main .banner .banner-info .banner-buttons-group {
   width: 100%;
