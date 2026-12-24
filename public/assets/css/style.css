@@ -2,31 +2,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,900;1,900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,900;1,900&display=swap");
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Quicksand, arial, sans-serif;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-i {
-  transition: 0.4s;
-}
-
-i:hover {
-  transform: scale(1.1);
-  opacity: 0.7;
-}
-
-body {
-  background-color: #000;
-  overflow: hidden;
-}
-
 .container {
   width: 80%;
 }
@@ -420,14 +395,15 @@ main .banner {
   overflow: hidden;
   position: relative;
   height: 100vh;
+  min-height: 800px;
 }
 main .banner .banner-image {
-  width: 100%;
+  width: inherit;
   height: 100vh;
+  min-height: 800px;
   position: fixed;
   top: 0;
   margin: auto;
-  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("../images/banner1.jpg");
   background-repeat: none;
   display: flex;
   justify-content: center;
@@ -448,7 +424,7 @@ main .banner .banner-info {
   align-items: center;
   flex-direction: column;
   z-index: 20;
-  padding-top: 5%;
+  margin-top: 12%;
 }
 main .banner .banner-info .banner-buttons-group {
   width: 100%;
@@ -691,9 +667,92 @@ main .pag-item .contact .contact-item .address .social-group .social .social-lin
   font-size: 25px;
 }
 
-@media (max-width: 800px) {
+@media (min-width: 700px) and (max-width: 1100px) {
+  body .banner .banner-info {
+    width: 100%;
+  }
   body .banner .banner-info .banner-title {
     margin-top: 30px;
+  }
+  body .banner .banner-info h1 {
+    font-size: 35px;
+  }
+  body .banner .banner-info p {
+    max-width: 500px;
+    font-size: 40px;
+  }
+  body .banner .banner-info .banner-buttons {
+    gap: 5px;
+  }
+  body .pag-item {
+    height: auto;
+  }
+  body .pag-item .marca-dagua h1 {
+    font-size: 50px;
+  }
+  body .pag-item .pag-title {
+    margin-top: 8%;
+  }
+  body .pag-item .pag-title h3 {
+    color: #fff !important;
+    z-index: 2;
+    font-size: 30px;
+  }
+  body .pag-item .info-user .user-description {
+    max-width: 100%;
+  }
+  body .pag-item .contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  body .pag-item .contact .contact-item {
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  body .pag-item .contact .contact-item h1 {
+    color: #fff;
+    font-size: 18px;
+    text-transform: uppercase;
+  }
+  body .pag-item .contact .contact-item address {
+    width: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+  }
+  body .pag-item .contact .contact-item address .contact-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+  body .pag-item .contact .contact-item address .contact-group h3 {
+    font-weight: 400;
+    color: #fff;
+  }
+  body .pag-item .contact .contact-item address .social-group .social {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  body .pag-item .contact .contact-item address .social-group .social .social-link a i {
+    color: rgb(207, 206, 206);
+    font-size: 25px;
+  }
+}
+@media (max-width: 700px) {
+  body .banner .banner-info {
+    width: 100%;
+    padding: 20px 10px;
+  }
+  body .banner .banner-info .banner-title {
+    margin-top: 20px;
   }
   body .banner .banner-info h1 {
     font-size: 25px;
@@ -703,7 +762,6 @@ main .pag-item .contact .contact-item .address .social-group .social .social-lin
   }
   body .banner .banner-info .banner-buttons {
     gap: 5px;
-    flex-direction: column;
   }
   body .pag-item {
     height: auto;
@@ -1660,10 +1718,36 @@ main .pag-item .contact .contact-item .address .social-group .social .social-lin
     width: 80%;
   }
 }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Quicksand, arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+i {
+  transition: 0.4s;
+}
+
+i:hover {
+  transform: scale(1.1);
+  opacity: 0.7;
+}
+
+body {
+  background-color: #000;
+  overflow: hidden;
+}
+
 ::-moz-selection {
   background-color: rgb(192, 14, 14);
   color: #fff;
 }
+
 ::selection {
   background-color: rgb(192, 14, 14);
   color: #fff;

@@ -2,6 +2,23 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,900;1,900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,900;1,900&display=swap");
+
+
+@import './partials/color';
+@import './partials/responsive';
+@import './partials/components';
+@import './partials/header';
+@import './partials/home';
+@import './partials/cards-projects';
+@import './partials//knowledge';
+@import './partials/modal';
+@import './partials/footer';
+@import './partials/whatsapp';
+@import './partials//reload';
+@import './partials/project-description';
+@import './partials//project-video';
+@import './partials/page-image';
+
 *{
     margin: 0;
     padding: 0;
@@ -22,26 +39,9 @@ i:hover{
 }
 
 body{
-    background-color: #000;
+    background-color: $black;
     overflow: hidden;
 }
-
-@import './partials/color';
-@import './partials/responsive';
-@import './partials/components';
-@import './partials/header';
-@import './partials/home';
-@import './partials/cards-projects';
-@import './partials//knowledge';
-@import './partials/modal';
-@import './partials/footer';
-@import './partials/whatsapp';
-@import './partials//reload';
-@import './partials/project-description';
-@import './partials//project-video';
-@import './partials/page-image';
-
-
 
 ::selection{
     background-color: $red;

@@ -1,18 +1,18 @@
 main {
     position: relative;
-
     .banner {
         overflow: hidden;
         position: relative;
         height: 100vh;
+        min-height: 800px;
 
         .banner-image {
-            width: 100%;
+            width: inherit;
             height: 100vh;
+            min-height: 800px;
             position: fixed;
             top: 0;
             margin: auto;
-            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("../images/banner1.jpg");
             background-repeat: none;
             display: flex;
             justify-content: center;
@@ -34,7 +34,7 @@ main {
             align-items: center;
             flex-direction: column;
             z-index: 20;
-            padding-top: 5%;
+            margin-top: 12%;
 
             .banner-buttons-group {
                 width: 100%;
@@ -332,22 +332,128 @@ main {
     }
 }
 
-@media (max-width: $width1) {
+@media (min-width: 700px) and (max-width: 1100px) {
     body {
         .banner {
             .banner-info {
-                .banner-title{
+                width: 100%;
+
+                .banner-title {
                     margin-top: 30px;
+                }
+                h1 {
+                    font-size: 35px;
+                }
+                p {
+                    max-width: 500px;
+                    font-size: 40px;
+                }
+                .banner-buttons {
+                    gap: 5px;
+                }
+            }
+        }
+
+        .pag-item {
+            height: auto;
+
+            .marca-dagua {
+                h1 {
+                    font-size: 50px;
+                }
+            }
+
+            .pag-title {
+                margin-top: 8%;
+
+                h3 {
+                    color: #fff !important;
+                    z-index: 2;
+                    font-size: 30px;
+                }
+            }
+
+            .info-user .user-description {
+                max-width: 100%;
+            }
+
+            .contact {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+
+                .contact-item {
+                    width: 80%;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    flex-direction: column;
+
+                    h1 {
+                        color: $white;
+                        font-size: 18px;
+                        text-transform: uppercase;
+                    }
+
+                    address {
+                        width: auto;
+                        display: flex;
+                        justify-content: center;
+                        flex-direction: column;
+
+                        .contact-group {
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            gap: 10px;
+
+                            h3 {
+                                font-weight: 400;
+                                color: $white;
+                            }
+                        }
+
+                        .social-group {
+                            .social {
+                                width: 100%;
+                                display: flex;
+                                justify-content: center;
+                                gap: 20px;
+
+                                .social-link {
+                                    a i {
+                                        color: rgb(207, 206, 206);
+                                        font-size: 25px;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 700px) {
+    body {
+        .banner {
+            .banner-info {
+                width: 100%;
+                padding: 20px 10px;
+                .banner-title {
+                    margin-top: 20px;
                 }
                 h1 {
                     font-size: 25px;
                 }
-                p{
+                p {
                     font-size: 18px;
                 }
                 .banner-buttons {
                     gap: 5px;
-                    flex-direction: column;
+                    //flex-direction: column;
                 }
             }
         }
