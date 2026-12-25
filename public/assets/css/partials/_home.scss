@@ -3,13 +3,13 @@ main {
     .banner {
         overflow: hidden;
         position: relative;
-        min-height: 700px;
         height: 100vh;
+        min-height: 700px;
 
         .banner-image {
             width: inherit;
-            min-height: 600px;
             height: 100vh;
+            min-height: 600px;
             position: fixed;
             top: 0;
             margin: auto;
